@@ -1,0 +1,17 @@
+{
+  "name": "SHAWI Theorie",
+  "short_name": "SHAWI",
+  "start_url": "/shawi-theorie/",
+  "scope": "/shawi-theorie/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1E6BD6",
+  "icons": [
+    {
+      "src": "/shawi-theorie/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
